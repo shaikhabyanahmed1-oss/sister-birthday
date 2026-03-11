@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Huwaina 🎉</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: #fffbe6;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+    header {
+      text-align: center;
+      padding: 50px 20px;
+      background: #ffedf0;
+      color: #d63384;
+      font-family: 'Great Vibes', cursive;
+      font-size: 50px;
+    }
+    .book {
+      display: flex;
+      justify-content: center;
+      perspective: 1500px;
+      margin: 50px auto;
+      max-width: 900px;
+    }
+    .page {
+      width: 400px;
+      height: 500px;
+      background: #fff;
+      border: 2px solid #d63384;
+      box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+      margin: 0 -50px;
+      padding: 30px;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 1s;
+      cursor: pointer;
+    }
+    .page h2 {
+      color: #d63384;
+      font-family: 'Great Vibes', cursive;
+      font-size: 35px;
+      margin-bottom: 20px;
+    }
+    .page p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #333;
+    }
+    .page.flipped {
+      transform: rotateY(-180deg);
+      z-index: -1;
+    }
+    .pages-container {
+      position: relative;
+    }
+    .page::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(to left, rgba(0,0,0,0.05), transparent);
+      transform-origin: left;
+      pointer-events: none;
+    }
+    .instructions {
+      text-align: center;
+      font-size: 16px;
+      color: #555;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>Happy Birthday Huwaina 🎂💖</header>
+
+<div class="book pages-container">
+  <!-- Page 1 -->
+  <div class="page">
+    <h2>Page 1</h2>
+    <p>Dear Huwaina, 🌸</p>
+    <p>Wishing you a day filled with love, laughter, and endless happiness. This book holds hundreds of wishes and surprises just for you! 📖✨</p>
+  </div>
+
+  <!-- Page 2 -->
+  <div class="page">
+    <h2>Page 2</h2>
+    <p>May your dreams sparkle as brightly as your smile. 🌟</p>
+    <p>Remember, every year you grow, your heart grows bigger and your life gets more magical. 💖</p>
+  </div>
+
+  <!-- Page 3 -->
+  <div class="page">
+    <h2>Page 3</h2>
+    <p>🎉 Surprise Wishes! 🎉</p>
+    <ul>
+      <li>Happiness every single day.</li>
+      <li>Lots of chocolate and cake 🍫🍰</li>
+      <li>Friends who love you forever 💕</li>
+      <li>Adventure around every corner ✈️🌍</li>
+    </ul>
+  </div>
+
+  <!-- Page 4 -->
+  <div class="page">
+    <h2>Page 4</h2>
+    <p>And now… a twist! 🎭</p>
+    <p>Each page you turn brings a new surprise. Keep going, Huwaina! More wishes, fun facts, and memories are waiting for you. 🌈</p>
+  </div>
+
+  <!-- Add more pages like this up to hundreds if needed -->
+  <div class="page">
+    <h2>Page 5</h2>
+    <p>Thousands of wishes can't match the joy you bring to everyone around you. ✨</p>
+    <p>Keep shining, keep smiling, and enjoy your special day to the fullest! 🎊</p>
+  </div>
+
+</div>
+
+<div class="instructions">Click on a page to turn it! 📖</div>
+
+<script>
+  const pages = document.querySelectorAll('.page');
+  pages.forEach(page => {
+    page.addEventListener('click', () => {
+      page.classList.toggle('flipped');
+    });
+  });
+</script>
+
+</body>
+</html>
